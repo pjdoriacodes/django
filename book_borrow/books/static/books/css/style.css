@@ -1,0 +1,77 @@
+/* NAVBAR */
+.custom-navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 0;
+  z-index: 10;
+  background: transparent;
+}
+
+.navbar-brand, .nav-link {
+  color: #fff !important;
+}
+
+.nav-link:hover {
+  color: #ff4d4d !important;
+}
+
+/* HERO SECTION */
+.hero-section {
+  height: 100vh;
+  background-image: url("../images/bookbg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  top: 0;
+  left: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.hero-text {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.hero-btn {
+  border-radius: 30px;
+  font-weight: 500;
+  background-color: #e74c3c;
+  border: none;
+}
+
+.hero-btn:hover {
+  background-color: #c0392b;
+}
+
+/* LOGIN/REGISTER CARD */
+.login-bg {
+  background: linear-gradient(to right, #1d2b64, #f8cdda);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  padding: 20px;
+}
